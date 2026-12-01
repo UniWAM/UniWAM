@@ -98,9 +98,9 @@ separate original LIBERO / LIBERO-plus evaluation.
 
 
 ```bibtex
-@article{chen2026uniwam,
-  title = {UniWAM: Unified World-Action Model},
-  author={Chen, Jiayi and Song, Wenxuan and Wang, Jingbo and Zhou, Shuai and Gong, Xicheng and Fan, Zehua and Zhou, Ziyang and E, Junwu and Yan, Haodong and Li, Fuhao and Yu, Qize and Huang, Xu and Wang, Pengwei and Chen, Wen and Zhou, Shunbo and Li, Haoang},
+@article{song2026uniwam,
+  title={UniWAM: Unified World-Action Model},
+  author={Song, Wenxuan and Chen, Jiayi and Wang, Jingbo and Zhou, Shuai and Gong, Xicheng and Fan, Zehua and Zhou, Ziyang and Yan, Haodong and Li, Fuhao and Yu, Qize and others},
   journal={arXiv preprint arXiv:2610.02054},
   year={2026}
 }
